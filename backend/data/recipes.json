@@ -1,0 +1,313 @@
+[
+  {
+    "id": "1",
+    "title": "Classic Spaghetti Carbonara",
+    "image": "https://via.placeholder.com/400x300/FFB6C1/000000?text=Carbonara",
+    "description": "Creamy Italian pasta with crispy bacon, eggs, and Parmesan cheese",
+    "prepTime": "20 mins",
+    "servings": 4,
+    "ingredients": [
+      "400g spaghetti",
+      "200g bacon or pancetta, diced",
+      "4 large eggs",
+      "100g Parmesan cheese, grated",
+      "Black pepper to taste",
+      "Salt for pasta water"
+    ],
+    "instructions": [
+      "Cook spaghetti in salted boiling water until al dente",
+      "While pasta cooks, fry bacon until crispy in a large pan",
+      "Beat eggs with Parmesan and black pepper in a bowl",
+      "Drain pasta, reserving 1 cup of pasta water",
+      "Toss hot pasta with bacon, then remove from heat",
+      "Quickly stir in egg mixture, adding pasta water to create creamy sauce",
+      "Serve immediately with extra Parmesan and black pepper"
+    ],
+    "sourceUrl": "https://www.themealdb.com/meal/52771",
+    "sourceName": "TheMealDB",
+    "license": "CC BY-SA 3.0",
+    "attributionText": "Recipe data from TheMealDB.com"
+  },
+  {
+    "id": "2",
+    "title": "Chocolate Chip Cookies",
+    "image": "https://via.placeholder.com/400x300/8B4513/FFFFFF?text=Cookies",
+    "description": "Classic homemade cookies that are crispy outside and chewy inside",
+    "prepTime": "40 mins",
+    "servings": 24,
+    "ingredients": [
+      "2¼ cups all-purpose flour",
+      "1 cup butter, softened",
+      "¾ cup brown sugar",
+      "¾ cup white sugar",
+      "2 eggs",
+      "2 tsp vanilla extract",
+      "1 tsp baking soda",
+      "1 tsp salt",
+      "2 cups chocolate chips"
+    ],
+    "instructions": [
+      "Preheat oven to 375°F (190°C)",
+      "Cream butter and sugars together until fluffy",
+      "Beat in eggs and vanilla extract",
+      "In separate bowl, mix flour, baking soda, and salt",
+      "Gradually blend dry ingredients into butter mixture",
+      "Stir in chocolate chips",
+      "Drop rounded tablespoons onto ungreased cookie sheets",
+      "Bake 9-11 minutes until golden brown",
+      "Cool on baking sheet 2 minutes, then transfer to wire rack"
+    ],
+    "sourceUrl": "https://www.publicdomainrecipes.org/chocolate-chip-cookies",
+    "sourceName": "Public Domain Recipes",
+    "license": "Public Domain"
+  },
+  {
+    "id": "3",
+    "title": "Honey Garlic Chicken",
+    "image": "https://via.placeholder.com/400x300/FFA500/000000?text=Honey+Chicken",
+    "description": "Juicy chicken breasts with sweet and savory honey garlic glaze",
+    "prepTime": "25 mins",
+    "servings": 4,
+    "ingredients": [
+      "4 chicken breasts",
+      "3 tbsp honey",
+      "4 garlic cloves, minced",
+      "2 tbsp soy sauce",
+      "1 tbsp olive oil",
+      "Salt and pepper to taste",
+      "Sesame seeds for garnish"
+    ],
+    "instructions": [
+      "Season chicken with salt and pepper on both sides",
+      "Heat olive oil in a large pan over medium-high heat",
+      "Cook chicken 6-7 minutes per side until golden and cooked through",
+      "In a small bowl, mix honey, garlic, and soy sauce",
+      "Pour sauce over chicken and simmer 2-3 minutes",
+      "Turn chicken to coat in the glaze",
+      "Garnish with sesame seeds and serve with rice"
+    ],
+    "sourceUrl": "https://www.themealdb.com/meal/52824",
+    "sourceName": "TheMealDB",
+    "license": "CC BY-SA 3.0",
+    "attributionText": "Recipe data from TheMealDB.com"
+  },
+  {
+    "id": "4",
+    "title": "Fluffy Pancakes",
+    "image": "https://via.placeholder.com/400x300/FFE4B5/000000?text=Pancakes",
+    "description": "Light and airy pancakes perfect for weekend breakfast",
+    "prepTime": "20 mins",
+    "servings": 4,
+    "ingredients": [
+      "2 cups all-purpose flour",
+      "2 tbsp sugar",
+      "2 tsp baking powder",
+      "1 tsp salt",
+      "2 eggs",
+      "1¾ cups milk",
+      "4 tbsp melted butter",
+      "Maple syrup for serving"
+    ],
+    "instructions": [
+      "Mix flour, sugar, baking powder, and salt in a large bowl",
+      "In another bowl, whisk eggs, milk, and melted butter",
+      "Pour wet ingredients into dry, stir until just combined (lumps are OK)",
+      "Heat griddle to medium heat and grease lightly",
+      "Pour ¼ cup batter for each pancake",
+      "Cook until bubbles form on surface, then flip",
+      "Cook until golden brown on both sides",
+      "Serve hot with butter and maple syrup"
+    ],
+    "sourceUrl": "https://www.publicdomainrecipes.org/pancakes",
+    "sourceName": "Public Domain Recipes",
+    "license": "Public Domain"
+  },
+  {
+    "id": "5",
+    "title": "Veggie Buddha Bowl",
+    "image": "https://via.placeholder.com/400x300/32CD32/FFFFFF?text=Buddha+Bowl",
+    "description": "Healthy vegetarian grain bowl with roasted chickpeas and tahini",
+    "prepTime": "35 mins",
+    "servings": 2,
+    "ingredients": [
+      "1 cup quinoa",
+      "1 can (15oz) chickpeas, drained",
+      "2 cups kale, chopped",
+      "1 avocado, sliced",
+      "1 cup cherry tomatoes, halved",
+      "2 tbsp tahini",
+      "2 tbsp olive oil",
+      "1 tsp cumin",
+      "Salt and pepper to taste"
+    ],
+    "instructions": [
+      "Cook quinoa according to package directions",
+      "Toss chickpeas with olive oil, cumin, salt, and pepper",
+      "Roast chickpeas at 400°F for 20 minutes until crispy",
+      "Massage kale with a bit of olive oil to soften",
+      "Divide quinoa between two bowls",
+      "Top with chickpeas, kale, tomatoes, and avocado",
+      "Drizzle with tahini dressing"
+    ],
+    "sourceUrl": "https://www.themealdb.com/meal/52943",
+    "sourceName": "TheMealDB",
+    "license": "CC BY-SA 3.0",
+    "attributionText": "Recipe data from TheMealDB.com"
+  },
+  {
+    "id": "6",
+    "title": "Grilled Salmon with Vegetables",
+    "image": "https://via.placeholder.com/400x300/FF6347/FFFFFF?text=Salmon",
+    "description": "Healthy oven-baked salmon with roasted vegetables",
+    "prepTime": "25 mins",
+    "servings": 2,
+    "ingredients": [
+      "2 salmon fillets",
+      "2 cups broccoli florets",
+      "1 bell pepper, sliced",
+      "2 tbsp olive oil",
+      "Juice of 1 lemon",
+      "2 garlic cloves, minced",
+      "Fresh dill for garnish",
+      "Salt and pepper to taste"
+    ],
+    "instructions": [
+      "Preheat oven to 400°F (200°C)",
+      "Place salmon and vegetables on a baking sheet",
+      "Drizzle with olive oil and lemon juice",
+      "Sprinkle with minced garlic, salt, and pepper",
+      "Bake for 15-18 minutes until salmon flakes easily",
+      "Garnish with fresh dill",
+      "Serve immediately"
+    ],
+    "sourceUrl": "https://www.themealdb.com/meal/52819",
+    "sourceName": "TheMealDB",
+    "license": "CC BY-SA 3.0",
+    "attributionText": "Recipe data from TheMealDB.com"
+  },
+  {
+    "id": "7",
+    "title": "Chicken Stir Fry",
+    "image": "https://via.placeholder.com/400x300/FFA500/000000?text=Stir+Fry",
+    "description": "Quick Asian-style stir fry with chicken and vegetables",
+    "prepTime": "20 mins",
+    "servings": 4,
+    "ingredients": [
+      "500g chicken breast, sliced",
+      "2 bell peppers, sliced",
+      "1 onion, sliced",
+      "3 tbsp soy sauce",
+      "1 tbsp ginger, minced",
+      "2 garlic cloves, minced",
+      "2 tbsp vegetable oil",
+      "Cooked rice for serving"
+    ],
+    "instructions": [
+      "Heat oil in a large wok or pan over high heat",
+      "Add chicken and stir fry until cooked through, about 5 minutes",
+      "Remove chicken and set aside",
+      "Add vegetables, ginger, and garlic to the pan",
+      "Stir fry for 3-4 minutes until vegetables are tender-crisp",
+      "Return chicken to pan, add soy sauce",
+      "Toss everything together and serve over rice"
+    ],
+    "sourceUrl": "https://www.themealdb.com/meal/52772",
+    "sourceName": "TheMealDB",
+    "license": "CC BY-SA 3.0",
+    "attributionText": "Recipe data from TheMealDB.com"
+  },
+  {
+    "id": "8",
+    "title": "Margherita Pizza",
+    "image": "https://via.placeholder.com/400x300/FF6B6B/FFFFFF?text=Pizza",
+    "description": "Classic Italian pizza with tomato, mozzarella, and basil",
+    "prepTime": "45 mins",
+    "servings": 2,
+    "ingredients": [
+      "1 pizza dough (store-bought or homemade)",
+      "1 cup tomato sauce",
+      "200g fresh mozzarella, sliced",
+      "Fresh basil leaves",
+      "2 tbsp olive oil",
+      "Salt to taste"
+    ],
+    "instructions": [
+      "Preheat oven to 475°F (245°C)",
+      "Roll out pizza dough on a floured surface",
+      "Transfer to a pizza pan or baking sheet",
+      "Spread tomato sauce evenly over dough",
+      "Top with mozzarella slices",
+      "Drizzle with olive oil and sprinkle with salt",
+      "Bake for 12-15 minutes until crust is golden",
+      "Remove from oven and top with fresh basil leaves",
+      "Slice and serve hot"
+    ],
+    "sourceUrl": "https://www.themealdb.com/meal/52811",
+    "sourceName": "TheMealDB",
+    "license": "CC BY-SA 3.0",
+    "attributionText": "Recipe data from TheMealDB.com"
+  },
+  {
+    "id": "9",
+    "title": "Beef Tacos",
+    "image": "https://via.placeholder.com/400x300/FF69B4/000000?text=Tacos",
+    "description": "Spicy beef tacos with fresh toppings",
+    "prepTime": "25 mins",
+    "servings": 4,
+    "ingredients": [
+      "500g ground beef",
+      "1 packet taco seasoning",
+      "8 taco shells",
+      "1 cup lettuce, shredded",
+      "1 cup cheddar cheese, shredded",
+      "1 tomato, diced",
+      "Sour cream and salsa for serving"
+    ],
+    "instructions": [
+      "Brown ground beef in a large skillet over medium heat",
+      "Drain excess fat",
+      "Add taco seasoning and ¾ cup water",
+      "Simmer for 5 minutes until mixture thickens",
+      "Warm taco shells according to package directions",
+      "Fill each shell with seasoned beef",
+      "Top with lettuce, cheese, and tomatoes",
+      "Serve with sour cream and salsa"
+    ],
+    "sourceUrl": "https://www.themealdb.com/meal/52772",
+    "sourceName": "TheMealDB",
+    "license": "CC BY-SA 3.0",
+    "attributionText": "Recipe data from TheMealDB.com"
+  },
+  {
+    "id": "10",
+    "title": "Greek Salad",
+    "image": "https://via.placeholder.com/400x300/4682B4/FFFFFF?text=Greek+Salad",
+    "description": "Fresh Mediterranean salad with feta and olives",
+    "prepTime": "15 mins",
+    "servings": 4,
+    "ingredients": [
+      "2 cucumbers, chopped",
+      "4 tomatoes, chopped",
+      "1 red onion, sliced",
+      "200g feta cheese, cubed",
+      "1 cup Kalamata olives",
+      "¼ cup olive oil",
+      "2 tbsp red wine vinegar",
+      "1 tsp dried oregano",
+      "Salt and pepper to taste"
+    ],
+    "instructions": [
+      "Combine cucumbers, tomatoes, and onion in a large bowl",
+      "Add feta cheese and olives",
+      "In a small bowl, whisk olive oil, vinegar, and oregano",
+      "Pour dressing over salad",
+      "Toss gently to combine",
+      "Season with salt and pepper",
+      "Serve immediately or chill before serving"
+    ],
+    "sourceUrl": "https://www.themealdb.com/meal/52942",
+    "sourceName": "TheMealDB",
+    "license": "CC BY-SA 3.0",
+    "attributionText": "Recipe data from TheMealDB.com"
+  }
+]
